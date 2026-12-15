@@ -1,4 +1,4 @@
-# Telegram-Style Chat Application
+# Secure Chat Application
 
 A production-ready, full-stack chat application inspired by Telegram's structure and UX patterns. Built with React, Node.js, Express, MongoDB, and Socket.IO.
 
@@ -16,7 +16,7 @@ A production-ready, full-stack chat application inspired by Telegram's structure
 - ✅ **Responsive Design**: Works on mobile and desktop
 
 ### UI Features
-- Telegram-inspired layout with sidebar, chat window, and profile panel
+- layout with sidebar, chat window, and profile panel
 - Message grouping by date
 - Smooth animations and transitions
 - Unread message badges
@@ -187,7 +187,7 @@ The frontend will run on `http://localhost:5173`
 
 ## 🎨 UI/UX Features
 
-### Telegram-Inspired Design
+### Design
 - Left sidebar with chat list
 - Center panel for active conversation
 - Right panel for user profile (optional)
