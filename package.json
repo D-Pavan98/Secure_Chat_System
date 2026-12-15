@@ -1,0 +1,31 @@
+{
+  "name": "intelligent-secure-chat-system",
+  "version": "1.0.0",
+  "description": "Intelligent Secure Chat System using Logical and Probabilistic Reasoning (CN + MFAI)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "chat",
+    "websocket",
+    "encryption",
+    "ai",
+    "computer-networks",
+    "mfai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "type": "commonjs"
+}
