@@ -49,8 +49,14 @@ Project_2ndY/
 │   ├── server.js                # Express server
 │   ├── package.json
 │   └── .env.example
-│
-└── frontend/
+├── docs/
+|   ├── README.md
+│   ├── ARCHITECTURE.md
+│   ├── API_DOCUMENTATION.md
+│   ├── DATABASE_SCHEMA.md
+│   ├── SECURITY.md
+│   └── SOCKET_EVENTS.md
+└──frontend/
     ├── src/
     │   ├── components/
     │   │   ├── Sidebar.jsx      # Chat list sidebar
@@ -76,6 +82,7 @@ Project_2ndY/
     ├── package.json
     ├── vite.config.js
     └── tailwind.config.js
+
 ```
 
 ## 🛠️ Installation & Setup
